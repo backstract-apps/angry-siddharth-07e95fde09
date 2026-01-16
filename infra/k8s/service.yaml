@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: angry-siddharth-07e95fde09-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: angry-siddharth-07e95fde09
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
